@@ -1,0 +1,8 @@
+# Core dependencies
+gradio==4.16.0
+anthropic==0.18.0
+python-dotenv==1.0.0
+
+# Optional: If you want to use other AI APIs
+# openai==1.12.0
+# google-generativeai==0.3.0
